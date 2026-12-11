@@ -1,14 +1,14 @@
 {
   "name": "SimonIoT.ST-01大金空調ESPhome模組",
-  "version": "26.10.06",
+  "version": "26.12.11",
   "builds": [
     {
       "chipFamily": "ESP32-C3",
       "ota": {
-        "md5": "a21ca246f8a024262c04386f8cb59e62",
-        "path": "https://github.com/simonsiot/net-ota/raw/refs/heads/main/DK/c3mini/st01/ac-st01-dk-s261006-e251105-v261006.ota.bin",
+        "md5": "c37bda1e4f85f66f8a5996755742df2e",
+        "path": "https://github.com/simonsiot/net-ota/raw/refs/heads/main/DK/c3mini/st01/ac-st01-dk-s261211-e251105-v261211.ota.bin",
         "release_url": "",
-        "summary": "# v26.10.06\n ### ✨更新內容:\n 移除僅部分機型支援的狀態顯示：Online、Defrost、Valve、Short Cycle、System Defrost、Multizone Conflict。這些狀態多數機型不會回報，更新前會永遠顯示「離線／關閉」，容易被誤認為冷氣故障。更新後 Home Assistant 會自動移除上述實體；若仍有殘留，可在裝置頁面手動刪除。\n"
+        "summary": "# v26.12.11\n ### ✨更新內容:\n 冷氣卡片不再顯示濕度（多數大金機型不支援，原本會固定顯示 50%）；獨立濕度實體保留。\n"
       }
     }
   ]
